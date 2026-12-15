@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><title>aissasell Arch Linux Repository</title></head>
+<body>
+  <h1>aissasell Arch Linux Repository</h1>
+  <pre>curl -fsSL https://aissasell.github.io/arch/pubkey.gpg | sudo pacman-key --add -
+sudo pacman-key --lsign-key aissasell@gmail.com
+printf '\n[aissasell]\nServer = https://aissasell.github.io/arch/$arch\n' | sudo tee -a /etc/pacman.conf
+sudo pacman -Syu lsi</pre>
+</body>
+</html>
